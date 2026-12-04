@@ -26,7 +26,7 @@
 <!-- Privacy Policy -->
 <section class="privacy">
     <h1>Privacy Policy</h1>
-    <p class="last-updated">Last updated: November 1, 2026</p>
+    <p class="last-updated">Last updated: December 4, 2026</p>
 
     <h2>Overview</h2>
     <p>Allowance ("the App") helps families track kids' allowance money. You can use it on one device without an account, and nothing you enter leaves that device. If you turn on family sharing, your family's data is stored on our servers so the grown-ups and kids you invite can see it. We don't sell data, show ads, or track you across other apps.</p>
@@ -56,6 +56,9 @@
     <h2>Kids' Devices</h2>
     <p>A grown-up can set up a kid's device with a code. The kid's device doesn't need an account, email, or any personal information. It gets a random ID that lets it read that one kid's balances and transactions. It can't change anything or see other kids. Any grown-up in the family can turn off access at any time.</p>
     <p>A kid's Apple Watch works the same way. It shows a short code that a grown-up types on their phone. To connect it, we keep the code and a random secret. They expire after 10 minutes and are then deleted automatically. The watch app doesn't include Firebase Analytics or Crashlytics, so it sends no analytics or crash reports.</p>
+
+    <h2>Connecting Claude</h2>
+    <p>With Family sharing, a grown-up can connect Claude, Anthropic's AI assistant, to their family. It's off unless a grown-up turns it on by signing in and allowing it. Once connected, Claude can see the family's kids, balances and transactions, and can add or take away money or pay allowance when that grown-up asks it to. What Claude reads is sent to Anthropic and handled under <a href="https://www.anthropic.com/legal/privacy">Anthropic's privacy policy</a>. We keep only a random access token for the connection, which ends when the grown-up removes the connector in Claude, leaves the family, or deletes their account.</p>
 
     <h2>Subscriptions</h2>
     <p>Family sharing is a subscription purchased through Apple. Apple handles payment, and we never see your payment details or Apple ID. To unlock sharing for your family, we store the subscription's transaction ID, its status and renewal date, and which family member bought it. You can manage or cancel the subscription in your Apple ID settings.</p>
@@ -92,7 +95,8 @@
     <h2>Third-Party Services</h2>
     <ul>
         <li><strong>Apple</strong>: Sign in with Apple and subscriptions</li>
-        <li><strong>Google</strong>: Google Sign-In, and Firebase (Authentication, Cloud Firestore, Cloud Functions, Analytics, Crashlytics)</li>
+        <li><strong>Google</strong>: Google Sign-In, and Firebase (Authentication, Cloud Firestore, Cloud Functions, Hosting, Analytics, Crashlytics)</li>
+        <li><strong>Anthropic</strong>: Claude, only for families where a grown-up connects it</li>
     </ul>
     <p>These services are subject to <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a> and <a href="https://firebase.google.com/support/privacy">Google's Firebase privacy policy</a>.</p>
 
